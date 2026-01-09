@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Les Privat Profesional – Ibu Mariana</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+<style>
+:root{
+--bg-main:#0B0F19;
+--bg-soft:#111827;
+--text-main:#FFFFFF;
+--text-soft:#E5E7EB;
+--text-muted:#9CA3AF;
+--accent:#3B82F6;
+}
+html{scroll-behavior:smooth}
+body{
+font-family:'Poppins',sans-serif;
+background:var(--bg-main);
+color:var(--text-main);
+}
+section{padding:90px 0}
+p,li{color:var(--text-soft);line-height:1.7}
+
+/* INTRO */
+#intro{
+position:fixed;
+inset:0;
+background:linear-gradient(135deg,#020617,#0B0F19);
+display:flex;
+align-items:center;
+justify-content:center;
+z-index:99999;
+text-align:center;
+animation:fadeIn 1.2s ease;
+}
+#intro .content{animation:zoomIn 1.2s ease}
+#intro i{font-size:64px;color:var(--accent);margin-bottom:20px}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes zoomIn{from{transform:scale(.85);opacity:0}to{transform:scale(1);opacity:1}}
+
+/* NAVBAR */
+.navbar{background:rgba(2,6,23,.85);backdrop-filter:blur(12px)}
+
+/* HERO */
+.hero{
+background:
+radial-gradient(circle at top right,rgba(59,130,246,.15),transparent 40%),
+linear-gradient(135deg,#0B0F19,#111827);
+}
+.hero-img{
+width:100%;height:460px;
+object-fit:cover;border-radius:24px;
+box-shadow:0 40px 90px rgba(0,0,0,.7);
+}
+
+/* COMPONENT */
+.badge-pro{
+background:rgba(59,130,246,.18);
+color:#93C5FD;
+padding:8px 24px;
+border-radius:999px;
+font-size:.85rem;
+font-weight:600;
+}
+.card{
+background:linear-gradient(180deg,#111827,#0F172A);
+border-radius:24px;
+border:none;
+color:var(--text-main);
+box-shadow:0 30px 70px rgba(0,0,0,.7);
+height:100%;
+}
+.card i{color:var(--accent)}
+.btn-main{
+background:linear-gradient(135deg,#2563EB,#3B82F6);
+color:#fff;
+border-radius:999px;
+padding:14px 38px;
+font-weight:600;
+border:none;
+}
+.price{font-size:2.2rem;font-weight:700;color:#93C5FD}
+
+/* WA */
+.wa{
+position:fixed;
+bottom:26px;right:26px;
+width:64px;height:64px;
+background:#25D366;
+color:#fff;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:28px;
+z-index:999;
+}
+
+footer{background:#020617;color:var(--text-muted)}
+</style>
+</head>
+
+<body>
+
+<!-- INTRO -->
+<div id="intro">
+<div class="content">
+<i class="fa fa-graduation-cap"></i>
+<h1 class="fw-bold">Selamat Datang</h1>
+<p class="mt-3">
+Website Resmi <strong>Les Privat Ibu Mariana</strong><br>
+TK • SD • SMK
+</p>
+<button class="btn btn-main mt-4 px-5" onclick="closeIntro()">Masuk Website</button>
+</div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+<a class="navbar-brand fw-bold" href="#">Les Privat</a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="nav">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#program">Program</a></li>
+<li class="nav-item"><a class="nav-link" href="#harga">Harga</a></li>
+<li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div class="container">
+<div class="row align-items-center g-5">
+<div class="col-lg-6">
+<span class="badge-pro">Les Privat TK • SD • SMK</span>
+<h1 class="mt-4 fw-bold">
+Membaca, Menulis<br>
+<span style="color:#93C5FD">Komputer (Word & Excel)</span>
+</h1>
+<p class="mt-4">
+Pendampingan privat sabar, terarah, dan disesuaikan dengan kemampuan siswa.
+</p>
+<a href="#kontak" class="btn btn-main mt-4">Konsultasi Gratis</a>
+</div>
+<div class="col-lg-6">
+<img src="foto-frovil.jpeg" class="hero-img" alt="Pengajar">
+</div>
+</div>
+</div>
+</section>
+
+<!-- PROGRAM -->
+<section id="program">
+<div class="container">
+<div class="text-center mb-5">
+<h2 class="fw-bold">Program Les Privat</h2>
+<p>Metode Sabar • Bertahap • Personal</p>
+</div>
+
+<div class="row g-4">
+<div class="col-md-6 col-lg-4">
+<div class="card p-4">
+<i class="fa fa-child fa-2x mb-3"></i>
+<h5 class="fw-bold">TK</h5>
+<ul>
+<li>Mengenal huruf A–Z</li>
+<li>Mengeja suku kata</li>
+<li>Membaca kalimat pendek</li>
+<li>Menulis huruf & angka</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4">
+<div class="card p-4">
+<i class="fa fa-book fa-2x mb-3"></i>
+<h5 class="fw-bold">SD</h5>
+<ul>
+<li>Membaca lancar</li>
+<li>Pemahaman bacaan</li>
+<li>Menulis rapi</li>
+<li>Pendampingan PR</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-12 col-lg-4">
+<div class="card p-4">
+<i class="fa fa-laptop fa-2x mb-3"></i>
+<h5 class="fw-bold">SMK (Komputer)</h5>
+<ul>
+<li>Microsoft Word</li>
+<li>Microsoft Excel</li>
+<li>Tabel & laporan</li>
+<li>Rumus dasar</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- HARGA -->
+<section id="harga" style="background:var(--bg-soft)">
+<div class="container text-center">
+<h2 class="fw-bold mb-4">Biaya Les</h2>
+<div class="row g-4 justify-content-center">
+<div class="col-md-4"><div class="card p-4"><div class="price">Rp 150.000</div><p>4x Pertemuan</p></div></div>
+<div class="col-md-4"><div class="card p-4"><div class="price">Rp 200.000</div><p>6x Pertemuan</p></div></div>
+<div class="col-md-4"><div class="card p-4"><div class="price">Rp 250.000</div><p>8x Pertemuan</p></div></div>
+</div>
+</div>
+</section>
+
+<!-- KONTAK -->
+<section id="kontak">
+<div class="container text-center">
+<h2 class="fw-bold mb-3">Hubungi Sekarang</h2>
+<p>Konsultasi GRATIS</p>
+
+<p class="mt-3">
+<i class="fa fa-envelope me-2"></i>
+<a href="mailto:yana1302@gmail.com" style="color:#93C5FD;text-decoration:none;">
+yana1302@gmail.com
+</a>
+</p>
+
+<a href="https://wa.me/6282157494983" class="btn btn-main mt-3">
+<i class="fab fa-whatsapp me-2"></i>WhatsApp
+</a>
+</div>
+</section>
+
+<footer class="py-4 text-center">
+<p>
+© 2026 Les Privat Ibu Mariana – Samarinda<br>
+Email: <a href="mailto:yana1302@gmail.com" style="color:#93C5FD;text-decoration:none;">
+yana1302@gmail.com</a>
+</p>
+</footer>
+
+<a href="https://wa.me/6282157494983" class="wa">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+function closeIntro(){
+const intro=document.getElementById("intro");
+intro.style.opacity="0";
+setTimeout(()=>intro.style.display="none",600);
+}
+setTimeout(closeIntro,3000);
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
